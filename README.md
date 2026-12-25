@@ -8,8 +8,8 @@ An intelligent Edge-to-Cloud IoT system that monitors 18650 lithium-ion solar ba
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/your-username/solar-battery-monitor.git
-cd solar-battery-monitor
+git clone https://github.com/kevinraj23/solar-battery.git
+cd solar-battery
 ```
 
 ### 2. Install Required Python Libraries
@@ -126,3 +126,6 @@ Users can chat directly with the bot on Telegram (`@mysolar_battery_health_bot`)
 ## 👥 Authors
 Developed for Engineering Mini-Project:  
 **Solar Battery Health Monitor and Automated Messenger**
+
+## License
+This project is licensed under the [MIT License](LICENSE).
